@@ -1,6 +1,6 @@
 module github.com/scottyeager/pal
 
-go 1.22
+go 1.23.0
 
 require (
 	github.com/anthropics/anthropic-sdk-go v0.2.0-alpha.10
@@ -33,7 +33,7 @@ require (
 	github.com/tidwall/sjson v1.2.5 // indirect
 	github.com/yuin/goldmark v1.7.8 // indirect
 	github.com/yuin/goldmark-emoji v1.0.4 // indirect
-	golang.org/x/net v0.35.0 // indirect
-	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/term v0.29.0 // indirect
+	golang.org/x/net v0.38.0 // indirect
+	golang.org/x/sys v0.31.0 // indirect
+	golang.org/x/term v0.30.0 // indirect
 )
